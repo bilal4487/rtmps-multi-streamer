@@ -1,0 +1,11 @@
+{
+    "m3u8_url": "./ase/sample_video.mp4",
+    "rtmps_destinations": [
+        {
+            "name": "منصة البث الرئيسية",
+            "url": "rtmps://fa723fc1b171.global-contribute.live-video.net",
+            "key": "sk_us-west-2_I57KH2XvLBkH_HnC4TJFxUHtJYjHyXMuswUqKAEGqZH"
+        }
+    ],
+    "loop_video": true
+}

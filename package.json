@@ -1,0 +1,20 @@
+{
+  "name": "rtmps-multi-streamer",
+  "version": "2.0.0",
+  "description": "نظام بث RTMPS متعدد المنصات مع واجهة React",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "frontend": "cd frontend && pnpm run dev",
+    "build": "cd frontend && pnpm run build"
+  },
+  "keywords": ["rtmps", "streaming", "multi-platform", "react", "nodejs", "ffmpeg"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
+
